@@ -15,3 +15,41 @@
 **Key Advantages**
 
 * The DLM bot stands out by offering a powerful blend of natural language understanding, lightweight design, and transparent reasoning, all without requiring an internet connection. Unlike traditional black-box AI models, DLM uses a clear Chain-of-Thought (CoT) process to show how it interprets and responds to user queries, whether it's recalling domain-specific knowledge from a local SQL database or solving arithmetic and unit conversion problems on the fly. Its ability to learn from custom queries, adapt to any industry, and operate entirely offline makes it ideal for privacy-conscious applications, embedded systems, and environments with limited connectivity. DLM is designed to be efficient, explainable, and easily deployable, making it a practical AI assistant for personal, business, or educational use cases.
+
+**Basic Usage Example**
+
+```python
+from dlm import DLM
+
+computation_model = DLM("compute", "general_base.db") # mathematical queries
+memory_model = DLM("recall", "general_base.db") # trained non-computational queries
+
+print("This is a DLM Demo. This bot has both a 'computation model' and a 'memory model' built-in.")
+user_choice = input("To run the 'computation model', type \"c\" or type \"m\" for the 'memory model': ")
+
+while user_choice.lower() != "c" and user_choice.lower() != "m":
+    user_choice = input("Please type either \"c\" or \"m\": ")
+
+print("\n")
+
+display_thought = input("Type \"True\" to see the bot's Chain-of-Thought (CoT) or type \"False\" to have it be a Black-Box (BB): ")
+while display_thought.lower() != "true" and display_thought.lower() != "false":
+    display_thought = input("You must type either \"True\" or \"False\": ")
+
+display_thought = bool(display_thought.title())
+
+print("\n")
+
+while user_choice.lower() != "stop":
+    if user_choice == "c":
+        user_choice = input("Q (computation): ")
+        computation_model.ask(user_choice, display_thought)
+    else:
+        user_choice = input("Q (memory): ")
+        memory_model.ask(user_choice, display_thought)
+    print("\n")
+    user_choice = input("Do you want to continue. Type \"stop\" to end the demo, or else enter \"c\" or \"m\" like before: ")
+    while user_choice.lower() != "c" and user_choice.lower() != "m" and user_choice.lower() != "stop":
+        user_choice = input("Please either type \"stop\", \"c\" or \"m\": ")
+    print("\n")
+```
