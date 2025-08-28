@@ -12,7 +12,7 @@
 
 **Key Advantages**
 
-* The DLM bot stands out by offering a powerful blend of natural language understanding, lightweight design, and transparent reasoning, all without requiring an internet connection. Unlike traditional black-box AI models, DLM uses a clear Chain-of-Thought (CoT) process to show how it interprets and responds to user queries, whether it's recalling domain-specific knowledge from a local SQL database or solving arithmetic and unit conversion problems on the fly. Its ability to learn from custom queries, adapt to any industry, and operate entirely offline makes it ideal for privacy-conscious applications, embedded systems, and environments with limited connectivity. DLM is designed to be efficient, explainable, and easily deployable, making it a practical AI assistant for personal, business, or educational use cases.
+* The DLM bot stands out by offering a powerful blend of natural language understanding, lightweight design, and transparent reasoning. Unlike traditional black-box AI models, DLM uses a clear Chain-of-Thought (CoT) process to show how it interprets and responds to user queries, whether it's recalling domain-specific knowledge from a local SQL database or solving arithmetic and unit conversion problems on the fly. Its ability to learn from custom queries, adapt to any industry, and operate with low resource usage makes it ideal for privacy-conscious applications, embedded systems, and environments with efficiency in mind. DLM is designed to be efficient, explainable, and easily deployable, making it a practical AI assistant for personal, business, or educational use cases.
 
 **Basic Usage Example**
 
